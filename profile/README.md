@@ -10,6 +10,7 @@ AROICE HQ is a home for experimental ideas, personal productivity tools, and tho
 - [**Insight Journal**](https://blogs.aroice.in) – Essays, systems, and deep dives on tech & thought.  
 - [**Argon**](https://argon.aroice.in) – Chrome extension to reclaim your focus.
 - [**Ashes**](https://ashes.aroice.in) – New Tab Reimagined
+- [**Dekko**](https://dekko.aroice.in) – The old Android phone in your drawer, as a calm touch panel for your Mac or Linux PC. ([code](https://github.com/Aryan-Techie/phonebox-dekko))
   
 ---
 
